@@ -1,3 +1,4 @@
-![jesu](https://postfiles.pstatic.net/MjAxODAzMjhfMTUx/MDAxNTIyMTk2MDkyOTI3.Gryh1OUYaiCpkWvaj71Ls6xz8p2HXS0GPe7F11gSCY8g.KtdAjQ9gg2-ZyeO-I7B4PdeIBnaGxpYkHmbfqdoGUwUg.JPEG.chrisantus/jasu.jpg?type=w773)
-Welcome to the JASUSEONGGA wiki!
-This application is for self-ownership people around our neighborhood.
+https://github.com/rlaqks2/Image/blob/master/KakaoTalk_20180404_225241516.png?raw=true
+Welcome to the SMER wiki!
+It is often the case that one person household number is increasing. 
+Therefore, we will create an application that provides recipes.
