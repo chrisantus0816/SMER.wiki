@@ -3,4 +3,5 @@
 Welcome to the SMER wiki!
 
 It is often the case that one person household number is increasing. 
+
 Therefore, we will create an application that provides recipes.
