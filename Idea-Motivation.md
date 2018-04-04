@@ -1,12 +1,5 @@
-There are already many cooking applications. 
+![](http://pds.joins.com/news/component/htmlphoto_mmdata/201504/11/htm_20150411073610101012.jpg)
 
-However, we will apply the existing features and add additional features.
+It is often the case that one person household number is increasing. 
 
-
-1. Save your material and provide recipe information through materials and materials
-
-2. Culinary selection through food selection menu and food recipe selection
-
-3. Provide recipes that can be made by setting the upper limit of money
-
-4. Randomly recommend menu and recipe.
+Therefore, we will create an application that provides recipes.
