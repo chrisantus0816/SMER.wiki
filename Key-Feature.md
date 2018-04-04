@@ -1,15 +1,9 @@
-## Restaurants Data Collecting 
-![](https://github.com/peppermintc/for-image-upload/blob/master/%EC%A7%80%EB%8F%84%EA%B8%88.png?raw=true)
-> Find 10 small restaurants near the 
->      Gachon University and visit them. 
-> 
-> Get information for advertisement from the restaurants by contact. 
-> (picture, menu, price, location)
-> 
-## Form
-![](https://github.com/peppermintc/for-image-upload/blob/master/3.PNG?raw=true)
-> Hand out the created form.
->
-> The form requires the data of restaurant’s representative menu, price and some introduction.
->
-> Collect them to apply data on the app.
+![](https://c-lj.gnst.jp/public/article/detail/a/00/00/a0000465/img/basic/a0000465_main.jpg?20170412181643)
+
+1. Save your material and provide recipe information through materials and materials
+
+2. Culinary selection through food selection menu and food recipe selection
+
+3. Provide recipes that can be made by setting the upper limit of money
+
+4. Randomly recommend menu and recipe.
