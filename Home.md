@@ -5,3 +5,8 @@ Welcome to the SMER( Sweet Memory Enjoy Recipe ) wiki!
 It is often the case that one person household number is increasing. 
 
 Therefore, we will create an application that provides recipes.
+
+Kindly download 'SMER' application on the android app store.
+
+Visit our website for more information. 
+https://haminjp.wixsite.com/smer
