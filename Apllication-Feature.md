@@ -6,6 +6,3 @@
 
 ## Ingredient Recommendation
 ![](https://github.com/peppermintc/for-image-upload/blob/master/Ingredient.gif?raw=true)
-
-## Menu
-![](https://github.com/peppermintc/for-image-upload/blob/master/Menu.gif?raw=true)
